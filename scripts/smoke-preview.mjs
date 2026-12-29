@@ -1,9 +1,13 @@
 import { spawn } from 'node:child_process'
+import { createRequire } from 'node:module'
+import { dirname, join } from 'node:path'
 import { setTimeout as delay } from 'node:timers/promises'
 
+const require = createRequire(import.meta.url)
+const viteCli = join(dirname(require.resolve('vite')), '..', '..', 'bin', 'vite.js')
 const port = 4174
 const origin = `http://127.0.0.1:${port}`
-const server = spawn(process.execPath, ['node_modules/vite/bin/vite.js', 'preview', '--host', '127.0.0.1', `--port=${port}`], { stdio: 'ignore' })
+const server = spawn(process.execPath, [viteCli, 'preview', '--host', '127.0.0.1', `--port=${port}`], { stdio: 'ignore' })
 
 try {
   let page
