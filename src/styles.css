@@ -34,3 +34,44 @@
   .contact-mail{font-size:14px}.contact-bottom p{font-size:14px}.contact-socials a{font-size:12px}
   .copyright,.back-top{font-size:10px}
 }
+
+/* Final readability and polish pass */
+.site-shell{background:radial-gradient(ellipse at 77% 4%,rgba(112,167,235,.12),transparent 26%),var(--paper)}
+.topbar{background:rgba(244,247,251,.76);backdrop-filter:blur(14px)}
+.hero-art{background:linear-gradient(145deg,#e9f3ff 0%,#dceafa 100%);border-radius:10px;box-shadow:0 20px 60px rgba(31,61,99,.09)}
+.portrait-stage{background:linear-gradient(160deg,#d5e8fc 0%,#c5dcf5 100%);border-radius:190px 190px 8px 8px}
+.portrait-halo{background:#a8d0ff;opacity:.8}
+.project-card{background:linear-gradient(160deg,#fff 0%,#f8fbff 100%);border:1px solid rgba(48,78,114,.14);border-radius:11px;overflow:hidden;box-shadow:0 8px 28px rgba(34,66,105,.055);transition:transform .25s ease,box-shadow .25s ease}
+.project-card:hover{transform:translateY(-5px);box-shadow:0 18px 42px rgba(34,66,105,.13)}
+.project-image-art{height:clamp(250px,27vw,320px);border-radius:0}
+.project-card .project-meta,.project-card>h3,.project-card>p,.project-card>.project-tags,.project-card>.project-links{margin-left:20px;margin-right:20px}
+.project-card .project-meta{margin-top:19px}
+.project-card h3{font-size:27px;margin-top:11px;margin-bottom:9px}
+.project-card>p{line-height:1.75;color:#52657b}
+.project-card>.project-tags{margin-top:16px}
+.project-card>.project-links{margin-top:19px;margin-bottom:21px}
+.skill-grid{border-radius:10px;overflow:hidden;background:#fbfdff}
+.skill-card{min-height:200px;background:#fbfdff}
+.skill-card:hover{background:#e6f1fd}
+.journey-card,.achievement-card,.certificate-card{border-radius:10px}
+.journey-card{background:linear-gradient(145deg,#f4f8fd,#eaf2fb)}
+.education-card{background:linear-gradient(145deg,#f0f6fd,#dfebf8)}
+.achievement-card,.achievement-card:nth-child(2){background:linear-gradient(145deg,#edf5ff,#e0ecfa)}
+.certificate-card{background:#f8fbff;overflow:hidden}
+.button-primary{box-shadow:0 5px 14px rgba(29,42,59,.12)}
+@media(min-width:651px){
+  .eyebrow{font-size:13px}.hero-intro{font-size:18px;line-height:1.8}.button-primary,.text-link{font-size:14px}
+  .section-heading>p,.toolkit-aside{font-size:16px}.project-meta{font-size:13px}.project-card>p{font-size:16px}
+  .project-tags span{font-size:12px}.project-links a{font-size:13px}.about-copy>p{font-size:16px}
+  .skill-card h3{font-size:17px}.skill-card p{font-size:15px}.journey-card>p{font-size:15px}
+  .certificate-card h3{font-size:14px}.certificate-card p{font-size:12px}.achievement-card>small{font-size:12px}
+  .contact-bottom p{font-size:15px}.contact-socials a{font-size:13px}.copyright,.back-top{font-size:11px}
+}
+@media(min-width:651px) and (max-width:900px){.nav{gap:22px}.project-image-art{height:250px}.project-card .project-meta,.project-card>h3,.project-card>p,.project-card>.project-tags,.project-card>.project-links{margin-left:15px;margin-right:15px}}
+@media(max-width:650px){
+  .project-card{border-radius:9px}.project-image-art{height:230px}.project-card .project-meta,.project-card>h3,.project-card>p,.project-card>.project-tags,.project-card>.project-links{margin-left:14px;margin-right:14px}
+  .project-meta{font-size:10px}.project-card>p{font-size:12px;line-height:1.7}.project-tags span{font-size:9px}.project-links a{font-size:10px}
+  .skill-card p{font-size:10px}.journey-card>p{font-size:11px}.achievement-card>small{font-size:9px}.certificate-card h3{font-size:11px}.certificate-card p{font-size:8px}
+  .contact-socials a{font-size:10px}.copyright,.back-top{font-size:8px}.eyebrow{font-size:10px}
+}
+@media(max-width:390px){.project-card>p{font-size:11px}.project-links a{font-size:9px}.skill-card p{font-size:10px}.certificate-card p{font-size:8px}}
