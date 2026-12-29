@@ -2,15 +2,79 @@ import { useState } from 'react'
 import { motion, useReducedMotion } from 'framer-motion'
 import { ArrowDown, ArrowDownRight, ArrowRight, ArrowUpRight, Mail, Menu, X, Sparkles, Code2, Layers3, BrainCircuit, Database, ExternalLink, GraduationCap, Trophy, Phone, BriefcaseBusiness } from 'lucide-react'
 
+
 const projects = [
-  { n: '03', title: 'AI-Powered SaaS', type: 'AI · Product studio', desc: 'A suite of AI tools for resume analysis, article and blog writing, image generation, and background removal.', stack: ['React', 'Gemini', 'PostgreSQL', 'Clerk'], image: '/images/project4.webp', live: 'https://intellicore-ai-dusky.vercel.app/', source: 'https://github.com/Sanchay-Kumar-Singh/AI-Powered_SaaS_Web_App_Using-PERN_STACK' },
-  { n: '05', title: 'TrackPath', type: 'Career tech · MERN', desc: 'A job search workspace to organize applications, keep company details together, and follow each application’s progress.', stack: ['React', 'Node.js', 'MongoDB', 'JWT'], image: '/images/project9.webp', live: 'https://track-path-job-application-tracking-kappa.vercel.app/login', source: 'https://github.com/Sanchay-Kumar-Singh/TrackPath-Job_Application_Tracking_System-Using-MERN-Stack' },
-  { n: '04', title: 'Finance & Expense Tracker', type: 'Fintech · MERN', desc: 'A finance dashboard for managing income and expenses, with transaction analytics and budget insights.', stack: ['React', 'Express', 'MongoDB', 'JWT'], image: '/images/project2.webp', live: 'https://finance-expense-beta.vercel.app/', source: 'https://github.com/Sanchay-Kumar-Singh/Finance-Expense_Tracker_Web_App_Using-MERN_STACK' },
-  { n: '06', title: 'Blog Platform', type: 'Full stack · Publishing', desc: 'A responsive publishing platform to create, manage, and explore posts with authentication and database-backed APIs.', stack: ['React', 'Tailwind', 'Express', 'MongoDB'], image: '/images/project6.webp', live: 'https://blog-platform-4l1r.vercel.app/', source: 'https://github.com/Sanchay-Kumar-Singh/Blog-Platform' },
-  { n: '01', title: 'Code Editor', type: 'Frontend · Developer tools', desc: 'A lightweight browser code editor with a clean workspace for writing and previewing HTML, CSS, and JavaScript.', stack: ['HTML', 'CSS', 'JavaScript'], image: '/images/project7.webp', live: 'https://sanchay-code-editor.vercel.app/', source: 'https://github.com/Sanchay-Kumar-Singh/Code_Editor-Bulid-Using-JavaScript' },
-  { n: '07', title: 'Real-Time News', type: 'Frontend · APIs', desc: 'A responsive news reader with live API content, searchable stories, and category filters.', stack: ['JavaScript', 'REST API', 'Search'], image: '/images/project8.webp', live: 'https://news-website-build-using-javascript.vercel.app/', source: 'https://github.com/Sanchay-Kumar-Singh/Real-Time-News-Website_Using_Javascript' },
-  { n: '02', title: 'LLaMA AI Chat', type: 'AI · Conversational apps', desc: 'An AI chat interface powered by LLaMA for context-aware responses, built for a focused and approachable chat experience.', stack: ['React', 'LLaMA API', 'CSS'], image: '/images/project1.webp', live: 'https://llama-ai-using-react-js.vercel.app/', source: 'https://github.com/Sanchay-Kumar-Singh/Llama-Ai_Using_React_Js' },
-]
+  {
+    n: '01',
+    title: 'Code Editor',
+    type: 'Frontend · Developer tools',
+    desc: 'A lightweight browser code editor with a clean workspace for writing and previewing HTML, CSS, and JavaScript.',
+    stack: ['HTML', 'CSS', 'JavaScript'],
+    image: '/images/project7.webp',
+    live: 'https://sanchay-code-editor.vercel.app/',
+    source: 'https://github.com/Sanchay-Kumar-Singh/Code_Editor-Bulid-Using-JavaScript'
+  },
+  {
+    n: '02',
+    title: 'LLaMA AI Chat',
+    type: 'AI · Conversational apps',
+    desc: 'An AI chat interface powered by LLaMA for context-aware responses, built for a focused and approachable chat experience.',
+    stack: ['React', 'LLaMA API', 'CSS'],
+    image: '/images/project1.webp',
+    live: 'https://llama-ai-using-react-js.vercel.app/',
+    source: 'https://github.com/Sanchay-Kumar-Singh/Llama-Ai_Using_React_Js'
+  },
+  {
+    n: '03',
+    title: 'AI-Powered SaaS',
+    type: 'AI · Product studio',
+    desc: 'A suite of AI tools for resume analysis, article and blog writing, image generation, and background removal.',
+    stack: ['React', 'Gemini', 'PostgreSQL', 'Clerk'],
+    image: '/images/project4.webp',
+    live: 'https://intellicore-ai-dusky.vercel.app/',
+    source: 'https://github.com/Sanchay-Kumar-Singh/AI-Powered_SaaS_Web_App_Using-PERN_STACK'
+  },
+  {
+    n: '04',
+    title: 'Finance & Expense Tracker',
+    type: 'Fintech · MERN',
+    desc: 'A finance dashboard for managing income and expenses, with transaction analytics and budget insights.',
+    stack: ['React', 'Express', 'MongoDB', 'JWT'],
+    image: '/images/project2.webp',
+    live: 'https://finance-expense-beta.vercel.app/',
+    source: 'https://github.com/Sanchay-Kumar-Singh/Finance-Expense_Tracker_Web_App_Using-MERN_STACK'
+  },
+  {
+    n: '05',
+    title: 'TrackPath',
+    type: 'Career tech · MERN',
+    desc: 'A job search workspace to organize applications, keep company details together, and follow each application’s progress.',
+    stack: ['React', 'Node.js', 'MongoDB', 'JWT'],
+    image: '/images/project9.webp',
+    live: 'https://track-path-job-application-tracking-kappa.vercel.app/login',
+    source: 'https://github.com/Sanchay-Kumar-Singh/TrackPath-Job_Application_Tracking_System-Using-MERN-Stack'
+  },
+  {
+    n: '06',
+    title: 'Blog Platform',
+    type: 'Full stack · Publishing',
+    desc: 'A responsive publishing platform to create, manage, and explore posts with authentication and database-backed APIs.',
+    stack: ['React', 'Tailwind', 'Express', 'MongoDB'],
+    image: '/images/project6.webp',
+    live: 'https://blog-platform-4l1r.vercel.app/',
+    source: 'https://github.com/Sanchay-Kumar-Singh/Blog-Platform'
+  }
+  // {
+  //   n: '07',
+  //   title: 'Real-Time News',
+  //   type: 'Frontend · APIs',
+  //   desc: 'A responsive news reader with live API content, searchable stories, and category filters.',
+  //   stack: ['JavaScript', 'REST API', 'Search'],
+  //   image: '/images/project8.webp',
+  //   live: 'https://news-website-build-using-javascript.vercel.app/',
+  //   source: 'https://github.com/Sanchay-Kumar-Singh/Real-Time-News-Website_Using_Javascript'
+  // }
+];
 const skills = [
   { icon: Code2, title: 'Frontend', text: 'HTML5 · CSS3 · JavaScript · React · Redux Toolkit · Tailwind CSS · Responsive UI' },
   { icon: Database, title: 'Backend & data', text: 'Node.js · Express · REST APIs · MongoDB · MySQL · PostgreSQL · Redis · JWT' },
